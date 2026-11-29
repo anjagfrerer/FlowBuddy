@@ -4,13 +4,24 @@ using UnityEngine.UI;
 
 public class ConfigureTask : MonoBehaviour
 {
-    public TaskDataManager taskDataManager;
-    public GameObject configureTaskPanel;
-    public TMP_InputField titleInput;
-    public TMP_InputField descriptionInput;
-    public TMP_InputField dueDateInput;
-    public Slider effortInput;
-    public Toggle importantToggle; // 80/20, optional: ohne Toggle bleibt alles wie bisher
+    [SerializeField]
+    private ListManager_TasksPage listManager_TasksPage;
+    [SerializeField]
+    private TaskListLoader taskListLoader;
+    [SerializeField]
+    private TaskDataManager taskDataManager;
+    [SerializeField]
+    private Panel configureTaskPanel;
+    [SerializeField]
+    private TMP_InputField titleInput;
+    [SerializeField]
+    private TMP_InputField descriptionInput;
+    [SerializeField]
+    private DueDateInput dueDateInput;
+    [SerializeField]
+    private Slider effortInput;
+    [SerializeField]
+    private Toggle importantToggle; // 80/20, optional: ohne Toggle bleibt alles wie bisher
 
     private Task task;
 
@@ -50,7 +61,7 @@ public class ConfigureTask : MonoBehaviour
 
             titleInput.text = "";
             descriptionInput.text = "";
-            dueDateInput.text = "";
+            
             effortInput.value = DefaultEffort;
             if (importantToggle != null) importantToggle.isOn = false;
             
@@ -62,14 +73,14 @@ public class ConfigureTask : MonoBehaviour
             task = existingTask;
             titleInput.text = existingTask.title;
             descriptionInput.text = existingTask.description;
-            dueDateInput.text = existingTask.dueDateString;
+            dueDateInput.InitDate(existingTask.dueDateString);
             effortInput.value = existingTask.estimatedEffort;
             if (importantToggle != null) importantToggle.isOn = existingTask.isImportant;
         }
         
     }
 
-    private bool AreFieldsValid(string newTitle, string description, string dueDate, string oldTitle = "")
+    private bool AreFieldsValid(string newTitle, string dueDate, string oldTitle = "")
     {
         UIManager uIManager = FindAnyObjectByType<UIManager>();
 
@@ -80,12 +91,6 @@ public class ConfigureTask : MonoBehaviour
             return false;
         }
 
-        if (string.IsNullOrWhiteSpace(description))
-        {
-            Debug.LogWarning("Aufgabe konnte nicht erstellt werden: Leere Beschreibung");
-            uIManager.ShowToast($"Empty description!");
-            return false;
-        }
 
         if (string.IsNullOrWhiteSpace(dueDate))
         {
@@ -113,7 +118,7 @@ public class ConfigureTask : MonoBehaviour
     {
         UIManager uIManager = FindAnyObjectByType<UIManager>();
 
-        if(!AreFieldsValid(titleInput.text, descriptionInput.text, dueDateInput.text, isNew ? "" : task.title))
+        if(!AreFieldsValid(titleInput.text, dueDateInput.GetDate(), isNew ? "" : task.title))
         {
             FeedbackManager.Play(FeedbackType.Error);
             return;
@@ -130,7 +135,7 @@ public class ConfigureTask : MonoBehaviour
             EnergyBudget.RegisterEffortChange(task, oldEffort);
         }
 
-        configureTaskPanel.SetActive(false);
+        configureTaskPanel.SwitchToPanel("MT");
         FeedbackManager.Play(FeedbackType.Success);
 
         if (isNew)
@@ -138,15 +143,15 @@ public class ConfigureTask : MonoBehaviour
         else
             uIManager.ShowToast($"{titleInput.text} updated!");
 
-        FindAnyObjectByType<ListManager_TasksPage>().RefreshList();
-        FindAnyObjectByType<TaskListLoader>().RefreshList();
+        listManager_TasksPage.RefreshList();
+        taskListLoader.RefreshList();
     }
 
-    public void setFields()
+    private void setFields()
     {
         task.title = titleInput.text;
         task.description = descriptionInput.text;
-        task.dueDateString = dueDateInput.text;
+        task.dueDateString = dueDateInput.GetDate();
         task.estimatedEffort = (int)effortInput.value;
         task.dueDateTicks = TaskPriority.ParseDueTicks(task.dueDateString);
         if (importantToggle != null) task.isImportant = importantToggle.isOn;

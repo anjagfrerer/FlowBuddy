@@ -155,6 +155,8 @@ public class LearningPackageMainScreen : MonoBehaviour
 
         yield return new WaitForSeconds(0.4f);
 
+        FeedbackManager.Play(FeedbackType.Success);
+
         if (toastWindow != null)
         {
             toastWindow.ShowToast($"Congratulations! You completed the learning package! +{packageCoins} coins", 3.0f);

@@ -114,7 +114,10 @@ public class ConfigureTask : MonoBehaviour
         UIManager uIManager = FindAnyObjectByType<UIManager>();
 
         if(!AreFieldsValid(titleInput.text, descriptionInput.text, dueDateInput.text, isNew ? "" : task.title))
+        {
+            FeedbackManager.Play(FeedbackType.Error);
             return;
+        }
 
         int oldEffort = task.estimatedEffort;
         setFields();
@@ -128,6 +131,7 @@ public class ConfigureTask : MonoBehaviour
         }
 
         configureTaskPanel.SetActive(false);
+        FeedbackManager.Play(FeedbackType.Success);
 
         if (isNew)
             uIManager.ShowToast($"{titleInput.text} added!");

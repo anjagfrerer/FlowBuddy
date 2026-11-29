@@ -48,6 +48,12 @@ public class TickableTaskItem : MonoBehaviour
         subjectText.text = subject != null ? subject.name.Substring(0, 1).ToUpper() : "?";
 
         completeToggle.onValueChanged.AddListener((isOn) => {
+            // Sofortige Rückmeldung beim Abhaken, nur beim Erledigen (nicht beim Zurücknehmen)
+            if (isOn)
+            {
+                FeedbackManager.Play(FeedbackType.Success);
+                DoneEffect.Play(completeToggle.transform as RectTransform);
+            }
             StartCoroutine(DelayedToggleRoutine(isOn));
         });
     }

@@ -11749,7 +11749,7 @@ MonoBehaviour:
   m_HandleRect: {fileID: 4093969052394032994}
   m_Direction: 2
   m_Value: 1
-  m_Size: 0.52441907
+  m_Size: 0.52442044
   m_NumberOfSteps: 0
   m_OnValueChanged:
     m_PersistentCalls:

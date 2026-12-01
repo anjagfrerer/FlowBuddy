@@ -1,7 +1,7 @@
 using UnityEngine;
 
 
-public class InventoryAccessoire : InventoryItem
+public class InventoryAccessoire : InventoryItemUI
 {
     [Header("Dragon")]
     [SerializeField] private float SatisfactionValue;

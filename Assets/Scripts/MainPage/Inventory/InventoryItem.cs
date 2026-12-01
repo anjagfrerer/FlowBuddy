@@ -2,7 +2,7 @@ using TMPro;
 using UnityEngine;
 using UnityEngine.UI;
 
-public abstract class InventoryItem : MonoBehaviour
+public abstract class InventoryItemUI : MonoBehaviour
 {
     [Header("UIElements")]
     [SerializeField]

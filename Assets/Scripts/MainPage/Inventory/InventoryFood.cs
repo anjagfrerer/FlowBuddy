@@ -2,7 +2,7 @@ using TMPro;
 using UnityEngine;
 
 
-public class InventoryFood : InventoryItem
+public class InventoryFood : InventoryItemUI
 {
     [SerializeField] private TMP_Text ItemAmount_TextField;
     [Header("Dragon")]

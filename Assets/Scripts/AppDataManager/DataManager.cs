@@ -102,7 +102,7 @@ public class DataManager : MonoBehaviour
         if (string.IsNullOrEmpty(itemName) || amount <= 0)
             return;
 
-        InventoryItem existing = appData.inventory.Find(i => i.itemName == itemName);
+        InventoryItem existing = appData.inventory.Find(i => string.Equals(i.itemName, itemName, System.StringComparison.OrdinalIgnoreCase));
         if (existing != null)
         {
             existing.quantity += amount;

@@ -96,4 +96,22 @@ public class DataManager : MonoBehaviour
             Debug.LogError($"Edit failed: Subject '{oldName}' not found.");
         }
     }
+
+    public void AddToInventory(string itemName, int amount = 1)
+    {
+        if (string.IsNullOrEmpty(itemName) || amount <= 0)
+            return;
+
+        InventoryItem existing = appData.inventory.Find(i => i.itemName == itemName);
+        if (existing != null)
+        {
+            existing.quantity += amount;
+        }
+        else
+        {
+            appData.inventory.Add(new InventoryItem { itemName = itemName, quantity = amount });
+        }
+
+        SaveData();
+    }
 }

@@ -16,6 +16,13 @@ public class StatusBarUI : MonoBehaviour
         statusBar = GetComponent<Slider>();
         statusBar.value = DataManager.Instance.appData.StatusValue;
     }
+
+    public void setSpan(int min, int max)
+    {
+        statusBar.maxValue = max;
+        statusBar.minValue = min;
+    }
+
     public void UpdateStatusBar(int value)
     {
         StartCoroutine(StatusBarCoroutine(statusBar.value,value));

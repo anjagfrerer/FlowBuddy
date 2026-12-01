@@ -1,0 +1,14 @@
+using TMPro;
+using UnityEngine;
+using UnityEngine.UI;
+
+public abstract class InventoryItem : MonoBehaviour
+{
+    [Header("UIElements")]
+    [SerializeField]
+    private Image Item_Image;
+    [SerializeField]
+    private TMP_Text ItemName_TextField;
+
+    public abstract void OnPress();
+}

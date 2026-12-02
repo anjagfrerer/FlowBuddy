@@ -7,29 +7,36 @@ public class CheckoutPanel : MonoBehaviour
     public TMP_Text itemInfoText;
     public Button buyButton;
 
-    private ShopItem selectedItem;
+    private ItemEntry selectedItem;
+    private bool isSelected;
 
-    public void SelectItem(ShopItem item)
+    void Start()
+    {
+        isSelected = false;
+    }
+
+    public void SelectItem(ItemEntry item)
     {
         selectedItem = item;
-        itemInfoText.text = item.name + ": " + item.price + " coins";
+        isSelected = true;
+        itemInfoText.text = item.getName() + ": " + item.getPrice() + " coins";
     }
 
     public void OnBuyClicked()
     {
-        Debug.Log("Coins: " + DataManager.Instance.appData.user.coins + " Price: " + selectedItem.price);
+        Debug.Log("Coins: " + DataManager.Instance.appData.user.coins + " Price: " + selectedItem.getPrice());
 
-        if (selectedItem == null)
+        if (!isSelected)
         {
             Debug.Log("Please select an item first!");
             return;
         }
 
-        if (DataManager.Instance.appData.user.coins >= selectedItem.price)
+        if (DataManager.Instance.appData.user.coins >= selectedItem.getPrice())
         {
-            DataManager.Instance.appData.user.coins -= selectedItem.price;
+            DataManager.Instance.appData.user.coins -= selectedItem.getPrice();
             DataManager.Instance.SaveData();
-            Debug.Log(selectedItem.name + " purchased!");
+            Debug.Log(selectedItem.getName() + " purchased!");
         }
         else
         {

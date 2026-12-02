@@ -7,24 +7,25 @@ public class ShopItemLoader : MonoBehaviour
 {
     public Transform content;
     public GameObject shopItemButton;
-    public List<ShopItem> shopItems;
+    public List<ItemEntry> itemEntry;
     private List<GameObject> spawnedItems = new List<GameObject>();
 
     void Start()
     {
-        Debug.Log("ShopItemLoader Start, item count: " + shopItems.Count);
+        var itemData = Resources.Load<ItemDatabase>("ItemDatabase").getItems();
+        Debug.Log("ShopItemLoader Start, item count: " + itemEntry.Count);
         LoadItems();
     }
 
     public void LoadItems()
     {
-        foreach (var item in shopItems)
+        foreach (var item in itemEntry)
         {
             AddListItem(item);
         }
     }
 
-    private void AddListItem(ShopItem item)
+    private void AddListItem(ItemEntry item)
     {
         GameObject newItem = Instantiate(shopItemButton, content);
         spawnedItems.Add(newItem);
@@ -34,25 +35,25 @@ public class ShopItemLoader : MonoBehaviour
         TMP_Text priceText = newItem.transform.Find("InfoPanel/Price/PriceText").GetComponent<TMP_Text>();
         Image img = newItem.transform.Find("Image").GetComponent<Image>();
 
-        nameText.text = item.name;
-        priceText.text = item.price + " coins";
-        img.sprite = item.image;
+        nameText.text = item.getName();
+        priceText.text = item.getPrice() + " coins";
+        img.sprite = item.getImage();
 
         Button button = newItem.GetComponent<Button>();
         button.onClick.AddListener(() => {
-            FindObjectOfType<CheckoutPanel>().SelectItem(item);
+            FindAnyObjectByType<CheckoutPanel>().SelectItem(item);
         });
     }
 
-    public void FilterByCategory(string category)
+    public void FilterByCategory(ShopItemCategory category)
     {
         foreach (GameObject item in spawnedItems)
             Destroy(item);
         spawnedItems.Clear();
 
-        foreach (var item in shopItems)
+        foreach (var item in itemEntry)
         {
-            if (item.category == category)
+            if (item.getCategory() == category)
                 AddListItem(item);
         }
     }
@@ -63,7 +64,7 @@ public class ShopItemLoader : MonoBehaviour
             Destroy(item);
         spawnedItems.Clear();
 
-        foreach (var item in shopItems)
+        foreach (var item in itemEntry)
             AddListItem(item);
     }
 }

@@ -12,4 +12,54 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 1aaf7f6d453aa60498504cb7b439ff1e, type: 3}
   m_Name: ItemDatabase
   m_EditorClassIdentifier: Assembly-CSharp::ItemDatabase
-  items: []
+  items:
+  - name: Apple
+    image: {fileID: 21300000, guid: 7660b40d1800e9d4cbc840c07030de47, type: 3}
+    price: 20
+    category: 0
+    satisfactionValue: 10
+  - name: Banana
+    image: {fileID: 21300000, guid: cb2a358cb282dd34d9b866d1e6b70838, type: 3}
+    price: 30
+    category: 0
+    satisfactionValue: 15
+  - name: Melon
+    image: {fileID: 21300000, guid: afcb239a9a5823342960f98f235d76e8, type: 3}
+    price: 35
+    category: 0
+    satisfactionValue: 18
+  - name: Strawberry
+    image: {fileID: 21300000, guid: 4348e1db336f23c498ae4007470d22e9, type: 3}
+    price: 25
+    category: 0
+    satisfactionValue: 13
+  - name: Grapes
+    image: {fileID: 21300000, guid: 6ca8c74ed9d3e044dadb75bf23419b26, type: 3}
+    price: 15
+    category: 0
+    satisfactionValue: 8
+  - name: BeanieWithTassels
+    image: {fileID: 21300000, guid: 365ff2c6a5538604bbdf475c76e47513, type: 3}
+    price: 100
+    category: 1
+    satisfactionValue: 50
+  - name: BirthdayHat
+    image: {fileID: 21300000, guid: 6ef9909c8d130c64389cc9c0eb91f220, type: 3}
+    price: 80
+    category: 1
+    satisfactionValue: 40
+  - name: SunHat
+    image: {fileID: 21300000, guid: 5710bba253f773f48a947cde911e3f31, type: 3}
+    price: 120
+    category: 1
+    satisfactionValue: 60
+  - name: SantaHat
+    image: {fileID: 21300000, guid: 5710bba253f773f48a947cde911e3f31, type: 3}
+    price: 140
+    category: 1
+    satisfactionValue: 70
+  - name: GraduationHat
+    image: {fileID: 21300000, guid: 536652903ec463b4a924bcb28b6918ce, type: 3}
+    price: 130
+    category: 1
+    satisfactionValue: 65

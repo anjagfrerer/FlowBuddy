@@ -5,8 +5,6 @@ using UnityEngine;
 public class InventoryFood : InventoryItemUI
 {
     [SerializeField] private TMP_Text ItemAmount_TextField;
-    [Header("Dragon")]
-    [SerializeField] private int SatisfactionValue;
 
     public void Start()
     {

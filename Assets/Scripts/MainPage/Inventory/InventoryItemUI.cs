@@ -9,6 +9,6 @@ public abstract class InventoryItemUI : MonoBehaviour
     private Image Item_Image;
     [SerializeField]
     private TMP_Text ItemName_TextField;
-    [SerializeField] private float SatisfactionValue;
+    [SerializeField] protected int SatisfactionValue;
     public abstract void OnPress();
 }

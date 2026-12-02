@@ -13,12 +13,17 @@ public class CheckoutPanel : MonoBehaviour
     void Start()
     {
         isSelected = false;
+        buyButton.onClick.AddListener(() =>
+        {
+            OnBuyClicked();
+        });
     }
 
     public void SelectItem(ItemEntry item)
     {
         selectedItem = item;
         isSelected = true;
+        Debug.Log(item.getName());
         itemInfoText.text = item.getName() + ": " + item.getPrice() + " coins";
     }
 

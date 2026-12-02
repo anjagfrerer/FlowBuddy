@@ -1,5 +1,5 @@
 public enum ShopItemCategory
 {
-    Food,
-    Clothes
+    Food = 0,
+    Clothes = 1
 }

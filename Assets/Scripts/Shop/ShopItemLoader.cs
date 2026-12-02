@@ -7,13 +7,13 @@ public class ShopItemLoader : MonoBehaviour
 {
     public Transform content;
     public GameObject shopItemButton;
-    public List<ItemEntry> itemEntry;
+    public ItemEntry[] itemEntry;
     private List<GameObject> spawnedItems = new List<GameObject>();
 
     void Start()
     {
-        var itemData = Resources.Load<ItemDatabase>("ItemDatabase").getItems();
-        Debug.Log("ShopItemLoader Start, item count: " + itemEntry.Count);
+        itemEntry = Resources.Load<ItemDatabase>("ItemDatabase").getItems();
+        Debug.Log("ShopItemLoader Start, item count: " + itemEntry.Length);
         LoadItems();
     }
 
@@ -27,25 +27,17 @@ public class ShopItemLoader : MonoBehaviour
 
     private void AddListItem(ItemEntry item)
     {
-        GameObject newItem = Instantiate(shopItemButton, content);
-        spawnedItems.Add(newItem);
+        ShopItemButton newItem = Instantiate(shopItemButton, content).GetComponent<ShopItemButton>();
+        spawnedItems.Add(newItem.gameObject);
         Debug.Log("Instantiated: " + newItem.name + " parent: " + newItem.transform.parent.name);
-        
-        TMP_Text nameText = newItem.transform.Find("InfoPanel/Name").GetComponent<TMP_Text>();
-        TMP_Text priceText = newItem.transform.Find("InfoPanel/Price/PriceText").GetComponent<TMP_Text>();
-        Image img = newItem.transform.Find("Image").GetComponent<Image>();
 
-        nameText.text = item.getName();
-        priceText.text = item.getPrice() + " coins";
-        img.sprite = item.getImage();
-
-        Button button = newItem.GetComponent<Button>();
-        button.onClick.AddListener(() => {
+        newItem.Init(item);
+        newItem.button.onClick.AddListener(() => {
             FindAnyObjectByType<CheckoutPanel>().SelectItem(item);
         });
     }
 
-    public void FilterByCategory(ShopItemCategory category)
+    public void FilterByCategory(int category)
     {
         foreach (GameObject item in spawnedItems)
             Destroy(item);
@@ -53,7 +45,7 @@ public class ShopItemLoader : MonoBehaviour
 
         foreach (var item in itemEntry)
         {
-            if (item.getCategory() == category)
+            if ((int) item.getCategory() == category)
                 AddListItem(item);
         }
     }

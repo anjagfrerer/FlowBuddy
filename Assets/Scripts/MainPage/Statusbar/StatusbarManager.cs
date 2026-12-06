@@ -39,14 +39,11 @@ public class StatusBarManager : MonoBehaviour
     void AddStatusValue(int value)
     {
         var newValue = DataManager.Instance.appData.StatusValue + value;
-        if((newValue < maximumSatisfaction + 10) && (newValue > minimumSatisfaction))
-            DataManager.Instance.appData.StatusValue = newValue;
-        else
-            DataManager.Instance.appData.StatusValue = Math.Clamp(newValue,minimumSatisfaction,maximumSatisfaction);
+        DataManager.Instance.appData.StatusValue = Math.Clamp(newValue,minimumSatisfaction,maximumSatisfaction);
 
-            DataManager.Instance.SaveData();
-            statusBar.UpdateStatusBar(DataManager.Instance.appData.StatusValue);
-            DragonRenderer.OnChangeMood(CheckMood(DataManager.Instance.appData.StatusValue));
+        DataManager.Instance.SaveData();
+        statusBar.UpdateStatusBar(DataManager.Instance.appData.StatusValue);
+        DragonRenderer.OnChangeMood(CheckMood(DataManager.Instance.appData.StatusValue));
         
         
     }

@@ -1,4 +1,3 @@
-using UnityEngine.UI;
 using UnityEngine;
 
 [CreateAssetMenu(fileName = "ItemDatabase", menuName = "Item Management/Item Database")]
@@ -14,7 +13,7 @@ public class ItemDatabase : ScriptableObject
 }
 
 [System.Serializable]
-public struct ItemEntry
+public class ItemEntry
 {
     [SerializeField]
     private string name;

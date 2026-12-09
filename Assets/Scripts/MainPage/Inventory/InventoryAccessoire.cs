@@ -1,7 +1,7 @@
 using UnityEngine;
 
 
-public class InventoryAccessoire : InventoryItemUI
+public class InventoryClothes : InventoryItemUI
 {
     public override void OnPress()
     {

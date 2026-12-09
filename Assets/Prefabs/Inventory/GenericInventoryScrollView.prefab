@@ -322,6 +322,7 @@ GameObject:
   m_Component:
   - component: {fileID: 8675463508313845697}
   - component: {fileID: 1937214074857353064}
+  - component: {fileID: 7660385202183837307}
   m_Layer: 5
   m_Name: Content
   m_TagString: Untagged
@@ -374,6 +375,20 @@ MonoBehaviour:
   m_ChildScaleWidth: 0
   m_ChildScaleHeight: 0
   m_ReverseArrangement: 0
+--- !u!114 &7660385202183837307
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2677969448651269922}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3245ec927659c4140ac4f8d17403cc18, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.ContentSizeFitter
+  m_HorizontalFit: 2
+  m_VerticalFit: 0
 --- !u!1 &3490570318086823244
 GameObject:
   m_ObjectHideFlags: 0
@@ -428,7 +443,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 0
+  m_IsActive: 1
 --- !u!224 &1154684885164367885
 RectTransform:
   m_ObjectHideFlags: 0
@@ -531,7 +546,7 @@ MonoBehaviour:
   m_HandleRect: {fileID: 6457842748456799163}
   m_Direction: 2
   m_Value: 0
-  m_Size: 0.9999999
+  m_Size: 1
   m_NumberOfSteps: 0
   m_OnValueChanged:
     m_PersistentCalls:
@@ -640,7 +655,7 @@ MonoBehaviour:
   m_HorizontalScrollbar: {fileID: 8276429977108965735}
   m_VerticalScrollbar: {fileID: 8080165972481325640}
   m_HorizontalScrollbarVisibility: 2
-  m_VerticalScrollbarVisibility: 0
+  m_VerticalScrollbarVisibility: 1
   m_HorizontalScrollbarSpacing: 0
   m_VerticalScrollbarSpacing: 0
   m_OnValueChanged:

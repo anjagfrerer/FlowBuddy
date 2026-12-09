@@ -151,7 +151,6 @@ GameObject:
   - component: {fileID: 5470022651874198060}
   - component: {fileID: 182698397948768017}
   - component: {fileID: 5995224074985471699}
-  - component: {fileID: 5953970128832067551}
   m_Layer: 5
   m_Name: GenericInventoryItem
   m_TagString: Untagged
@@ -287,7 +286,7 @@ MonoBehaviour:
     m_NormalColor: {r: 1, g: 1, b: 1, a: 1}
     m_HighlightedColor: {r: 0.9607843, g: 0.9607843, b: 0.9607843, a: 1}
     m_PressedColor: {r: 0.78431374, g: 0.78431374, b: 0.78431374, a: 1}
-    m_SelectedColor: {r: 0.9607843, g: 0.9607843, b: 0.9607843, a: 1}
+    m_SelectedColor: {r: 1, g: 1, b: 1, a: 1}
     m_DisabledColor: {r: 0.78431374, g: 0.78431374, b: 0.78431374, a: 0.5019608}
     m_ColorMultiplier: 1
     m_FadeDuration: 0.1
@@ -307,7 +306,7 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 5953970128832067551}
+      - m_Target: {fileID: 0}
         m_TargetAssemblyTypeName: InventoryFood, Assembly-CSharp
         m_MethodName: OnPress
         m_Mode: 1
@@ -319,22 +318,6 @@ MonoBehaviour:
           m_StringArgument: 
           m_BoolArgument: 0
         m_CallState: 2
---- !u!114 &5953970128832067551
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1742705433642391791}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 2c771b6e1c01b2b3882b9e4242d62d3c, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::InventoryFood
-  Item_Image: {fileID: 1626712076190649455}
-  ItemName_TextField: {fileID: 2938798459981853026}
-  ItemAmount_TextField: {fileID: 5834324826039062679}
-  SatisfactionValue: 25
 --- !u!1 &2362797133447892752
 GameObject:
   m_ObjectHideFlags: 0

@@ -11,13 +11,20 @@ public abstract class InventoryItemUI : MonoBehaviour
     private TMP_Text ItemName_TextField;
 
     [SerializeField] 
+    private GameObject ItemAmount_Display;
     protected TMP_Text ItemAmount_TextField;
     [SerializeField] 
     protected int SatisfactionValue;
     [SerializeField]
     private Button button;
 
-    public void InitializeUI(ItemEntry item,uint count = 0)
+    void Awake()
+    {
+        ItemAmount_TextField = ItemAmount_Display.GetComponentInChildren<TMP_Text>();
+        if(!ItemAmount_TextField) Debug.LogError($"{name}: No text component for item amount found.");
+    }
+
+    public void InitializeUI(ItemEntry item,int count = 0)
     {
         Item_Image.sprite = item.getImage();
         ItemName_TextField.text = item.getName();
@@ -25,7 +32,7 @@ public abstract class InventoryItemUI : MonoBehaviour
             ItemAmount_TextField.text = count.ToString();
         else
         {
-            ItemAmount_TextField.gameObject.SetActive(false);
+            ItemAmount_Display.SetActive(false);
             if(count < 1)
             {
                 button.interactable = false;

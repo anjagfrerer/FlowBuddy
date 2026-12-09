@@ -54,7 +54,7 @@ MonoBehaviour:
     category: 1
     satisfactionValue: 60
   - name: SantaHat
-    image: {fileID: 21300000, guid: 5710bba253f773f48a947cde911e3f31, type: 3}
+    image: {fileID: 21300000, guid: 6f955f561c703214d917cbf06a092999, type: 3}
     price: 140
     category: 1
     satisfactionValue: 70

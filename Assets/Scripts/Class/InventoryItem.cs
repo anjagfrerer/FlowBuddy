@@ -4,4 +4,5 @@ public class InventoryItem
 {
     public string itemName;  // Verweis auf ShopItem.name
     public int quantity;     // wie viele der User davon hat
+    public ShopItemCategory category { get; set; }
 }

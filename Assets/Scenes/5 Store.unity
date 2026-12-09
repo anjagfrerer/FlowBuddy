@@ -1256,6 +1256,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: '::'
   itemInfoText: {fileID: 906704115}
   buyButton: {fileID: 1966468481}
+  coinsDisplay: {fileID: 772365313}
 --- !u!114 &829875617
 MonoBehaviour:
   m_ObjectHideFlags: 0

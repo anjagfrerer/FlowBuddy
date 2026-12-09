@@ -10,12 +10,17 @@ public class CheckoutPanel : MonoBehaviour
     private ItemEntry selectedItem;
     private bool isSelected;
 
+    [SerializeField]
+    private CoinsDisplay coinsDisplay;
+
     void Start()
     {
         isSelected = false;
         buyButton.onClick.AddListener(() =>
         {
             OnBuyClicked();
+            // Update coins display
+            coinsDisplay.DisplayCoins();
         });
     }
 
@@ -23,8 +28,8 @@ public class CheckoutPanel : MonoBehaviour
     {
         selectedItem = item;
         isSelected = true;
-        Debug.Log(item.getName());
-        itemInfoText.text = item.getName() + ": " + item.getPrice() + " coins";
+        Debug.Log("Selected item: " + selectedItem.getName() + ", Category: " + selectedItem.getCategory());
+        itemInfoText.text = selectedItem.getName() + ": " + selectedItem.getPrice() + " coins";
     }
 
     public void OnBuyClicked()
@@ -33,15 +38,22 @@ public class CheckoutPanel : MonoBehaviour
 
         if (!isSelected)
         {
-            Debug.Log("Please select an item first!");
+            Debug.LogError("Please select an item first!");
+            itemInfoText.text = "No item selected";
             return;
         }
 
         if (DataManager.Instance.appData.user.coins >= selectedItem.getPrice())
         {
             DataManager.Instance.appData.user.coins -= selectedItem.getPrice();
+            
+            // Add item
+            bool purchased = DataManager.Instance.AddToInventory(selectedItem.getName(), selectedItem.getCategory(), 1);
+
             DataManager.Instance.SaveData();
-            Debug.Log(selectedItem.getName() + " purchased!");
+
+            if (purchased)
+                Debug.Log(selectedItem.getName() + " purchased!");
         }
         else
         {
@@ -54,5 +66,7 @@ public class CheckoutPanel : MonoBehaviour
         DataManager.Instance.appData.user.coins += 1000;
         DataManager.Instance.SaveData();
         Debug.Log("1000 coins added!");
+        // Update coins display
+        coinsDisplay.DisplayCoins();
     }
 }

@@ -97,21 +97,40 @@ public class DataManager : MonoBehaviour
         }
     }
 
-    public void AddToInventory(string itemName, int amount = 1)
+    public bool AddToInventory(string itemName, ShopItemCategory category, int amount = 1)
     {
         if (string.IsNullOrEmpty(itemName) || amount <= 0)
-            return;
+            return false;
 
+        
         InventoryItem existing = appData.inventory.Find(i => string.Equals(i.itemName, itemName, System.StringComparison.OrdinalIgnoreCase));
-        if (existing != null)
+
+        // Is it a first item? Add it, regardless of type
+        if (existing == null)
         {
-            existing.quantity += amount;
+            appData.inventory.Add(new InventoryItem { itemName = itemName, quantity = amount, category = category });
         }
-        else
+        else // There exists one, so check type
         {
-            appData.inventory.Add(new InventoryItem { itemName = itemName, quantity = amount });
+            existing.category = category;
+            if (category == ShopItemCategory.Food)
+            {
+                existing.quantity += amount;
+            } 
+            else
+            {
+                Debug.LogError("No duplicate clothes");
+                return false;
+            }
+        }
+
+        // Iterate through all inventory items + their counts
+        for (int i = 0; i < appData.inventory.Count; i++)
+        {
+            Debug.Log(i + ": " + appData.inventory[i].itemName + ", Amount: " + appData.inventory[i].quantity + "\n");
         }
 
         SaveData();
+        return true;
     }
 }

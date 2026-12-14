@@ -1,3 +1,4 @@
+using System;
 using System.IO;
 using UnityEngine;
 
@@ -124,16 +125,29 @@ public class DataManager : MonoBehaviour
             }
         }
 
-        // Iterate through all inventory items + their counts
-        for (int i = 0; i < appData.inventory.Count; i++)
-        {
-            Debug.Log(i + ": " + appData.inventory[i].itemName + ", Amount: " + appData.inventory[i].quantity + "\n");
-        }
-
         SaveData();
         return true;
     }
+    public bool SubtractFromInventory(string itemName, int amount = 1)
+    {
+        if (string.IsNullOrEmpty(itemName) || amount <= 0)
+            return false;
 
+        InventoryItem item = appData.inventory.Find(i => string.Equals(i.itemName, itemName, System.StringComparison.OrdinalIgnoreCase));
+
+        if (item == null){Debug.LogError($"Item '{itemName}' not found");return false;}
+        item.quantity -= amount; 
+
+        SaveData();
+        return true;
+
+    }
+    public void setEquippedItem(string ItemName)
+    {
+        if (appData.currentEquippedItem == ItemName) return;
+        appData.currentEquippedItem = ItemName;
+        SaveData();
+    }
 
     //Editor Functions
     public void EditorClearInventory()

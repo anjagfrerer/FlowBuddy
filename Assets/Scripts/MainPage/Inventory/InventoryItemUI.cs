@@ -6,17 +6,21 @@ public abstract class InventoryItemUI : MonoBehaviour
 {
     [Header("UIElements")]
     [SerializeField]
-    protected Image Item_Image;
+    private Image Item_Image;
     [SerializeField]
-    private TMP_Text ItemName_TextField;
-
+    protected TMP_Text ItemName_TextField;
     [SerializeField] 
-    private GameObject ItemAmount_Display;
+    protected GameObject ItemAmount_Display;
+    [SerializeField] 
     protected TMP_Text ItemAmount_TextField;
     [SerializeField] 
     protected int SatisfactionValue;
     [SerializeField]
     private Button button;
+
+    protected int amount;
+    protected string itemName;
+
 
     void Awake()
     {
@@ -27,26 +31,36 @@ public abstract class InventoryItemUI : MonoBehaviour
     public void InitializeUI(ItemEntry item,int count = 0)
     {
         Item_Image.sprite = item.getImage();
-        ItemName_TextField.text = item.getName();
-        if(count > 1)
-            ItemAmount_TextField.text = count.ToString();
+
+        itemName = item.getName();
+        ItemName_TextField.text = itemName;
+
+        amount = count;
+
+        if(amount > 1)
+            ItemAmount_TextField.text = amount.ToString();
         else
         {
             ItemAmount_Display.SetActive(false);
-            if(count < 1)
+            if(amount< 1)
             {
-                button.interactable = false;
+                DisableItem();
             }
             else
-                button.interactable = true;
+                EnableItem();
         }
 
         SatisfactionValue = item.getSatisfactionValue();
     }
-
     public void DisableItem()
     {
         button.interactable = false;
+        Item_Image.color = new Color(0,0,0,0.7f);
+    }
+    public void EnableItem()
+    {
+        button.interactable = true;
+        Item_Image.color = new Color(255,255,255,1f);
     }
     
     public abstract void OnPress();

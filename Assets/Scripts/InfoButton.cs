@@ -1,16 +1,12 @@
 using UnityEngine;
+using UnityEngine.Events;
 
 public class InfoButton : MonoBehaviour
 {
-    // Start is called once before the first execution of Update after the MonoBehaviour is created
-    void Start()
-    {
-        
-    }
+    [SerializeField] UnityEvent onPress;
 
-    // Update is called once per frame
-    void Update()
+    public void OnInfoButtonPress()
     {
-        
+        onPress?.Invoke();
     }
 }

@@ -112,6 +112,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 2877024812512477863, guid: 56cf0d92324885bd4a75b33398b2ed0f, type: 3}
+      propertyPath: m_PreferredHeight
+      value: 150
+      objectReference: {fileID: 0}
     - target: {fileID: 4664500332458696764, guid: 56cf0d92324885bd4a75b33398b2ed0f, type: 3}
       propertyPath: m_Name
       value: GenericTasksPanel

@@ -14,10 +14,12 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::DragonAnimation
   frames:
   - dragonAnimationFrames: {fileID: 11400000, guid: acf432b04bcf2e415809e6cf44d82a14, type: 2}
-    duration: 0.20000000298023224
+    duration: 0.2
   - dragonAnimationFrames: {fileID: 11400000, guid: 8558139ab4fb60d7e9503946ce19badb, type: 2}
-    duration: 0.20000000298023224
+    duration: 0.2
   - dragonAnimationFrames: {fileID: 11400000, guid: af64b734151619994a88eba8d9ecc932, type: 2}
-    duration: 0.20000000298023224
+    duration: 0.2
   - dragonAnimationFrames: {fileID: 11400000, guid: d066e21c73a7680a2a6dd0a1787f1a30, type: 2}
-    duration: 0.20000000298023224
+    duration: 0.2
+  - dragonAnimationFrames: {fileID: 11400000, guid: acf432b04bcf2e415809e6cf44d82a14, type: 2}
+    duration: 0

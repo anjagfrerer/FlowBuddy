@@ -133,4 +133,14 @@ public class DataManager : MonoBehaviour
         SaveData();
         return true;
     }
+
+
+    //Editor Functions
+    public void EditorClearInventory()
+    {
+        appData.inventory.Clear();
+        SaveData();
+        return;
+    }
+
 }

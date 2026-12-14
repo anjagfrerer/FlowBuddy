@@ -1,0 +1,37 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 53a2e569712ddd651876acf22bcb91dc, type: 3}
+  m_Name: Clapping
+  m_EditorClassIdentifier: Assembly-CSharp::DragonAnimation
+  frames:
+  - dragonAnimationFrames: {fileID: 11400000, guid: bfaf8003db7a8969a9d4aefe9c974d22, type: 2}
+    duration: 0.5
+  - dragonAnimationFrames: {fileID: 11400000, guid: a31d68c0d715c288bb459f48c7827366, type: 2}
+    duration: 0.3
+  - dragonAnimationFrames: {fileID: 11400000, guid: b2bb891d1836c52938a9fa1aec81b18c, type: 2}
+    duration: 0.2
+  - dragonAnimationFrames: {fileID: 11400000, guid: 0e6ef82e1504ec815898b5cfea8168cf, type: 2}
+    duration: 0.2
+  - dragonAnimationFrames: {fileID: 11400000, guid: b2bb891d1836c52938a9fa1aec81b18c, type: 2}
+    duration: 0.2
+  - dragonAnimationFrames: {fileID: 11400000, guid: 0e6ef82e1504ec815898b5cfea8168cf, type: 2}
+    duration: 0.2
+  - dragonAnimationFrames: {fileID: 11400000, guid: b2bb891d1836c52938a9fa1aec81b18c, type: 2}
+    duration: 0.2
+  - dragonAnimationFrames: {fileID: 11400000, guid: 0e6ef82e1504ec815898b5cfea8168cf, type: 2}
+    duration: 0.2
+  - dragonAnimationFrames: {fileID: 11400000, guid: b2bb891d1836c52938a9fa1aec81b18c, type: 2}
+    duration: 0.2
+  - dragonAnimationFrames: {fileID: 11400000, guid: 0e6ef82e1504ec815898b5cfea8168cf, type: 2}
+    duration: 0.2
+  - dragonAnimationFrames: {fileID: 11400000, guid: bfaf8003db7a8969a9d4aefe9c974d22, type: 2}
+    duration: 0

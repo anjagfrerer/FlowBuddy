@@ -1,0 +1,23 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 53a2e569712ddd651876acf22bcb91dc, type: 3}
+  m_Name: Eating
+  m_EditorClassIdentifier: Assembly-CSharp::DragonAnimation
+  frames:
+  - dragonAnimationFrames: {fileID: 11400000, guid: acf432b04bcf2e415809e6cf44d82a14, type: 2}
+    duration: 0.20000000298023224
+  - dragonAnimationFrames: {fileID: 11400000, guid: 8558139ab4fb60d7e9503946ce19badb, type: 2}
+    duration: 0.20000000298023224
+  - dragonAnimationFrames: {fileID: 11400000, guid: af64b734151619994a88eba8d9ecc932, type: 2}
+    duration: 0.20000000298023224
+  - dragonAnimationFrames: {fileID: 11400000, guid: d066e21c73a7680a2a6dd0a1787f1a30, type: 2}
+    duration: 0.20000000298023224

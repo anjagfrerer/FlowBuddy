@@ -46,7 +46,7 @@ public class InventoryManager : MonoBehaviour
                     continue;
                 }
 
-                AddItem(item, entry.quantity);
+                AddItem(item, entry);
             }
             if(ContentClothes.childCount < 1) AddShopButton(ContentClothes);
             if(ContentFood.childCount < 1) AddShopButton(ContentFood);
@@ -63,7 +63,7 @@ public class InventoryManager : MonoBehaviour
         Instantiate(ShopButton, content);
     }
 
-    void AddItem(ItemEntry entry, int count)
+    void AddItem(ItemEntry entry, InventoryItem data)
     {
         InventoryItemUI item;
         switch (entry.getCategory())
@@ -75,6 +75,6 @@ public class InventoryManager : MonoBehaviour
                 return;
         }
         InventoryUIItems.Add(item);
-        item.InitializeUI(entry,count);
+        item.InitializeUI(entry,data);
     }
 }

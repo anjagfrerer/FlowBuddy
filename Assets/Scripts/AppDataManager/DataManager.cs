@@ -1,5 +1,6 @@
 using System;
 using System.IO;
+using System.Linq;
 using UnityEngine;
 
 // Test comment
@@ -142,9 +143,14 @@ public class DataManager : MonoBehaviour
         return true;
 
     }
+    public InventoryItem GetInventoryItem(string itemName)
+    {
+        return appData.inventory.First(i => i.itemName == itemName);
+    }
     public void setEquippedItem(string ItemName)
     {
         if (appData.currentEquippedItem == ItemName) return;
+        GetInventoryItem(ItemName).used = true;
         appData.currentEquippedItem = ItemName;
         SaveData();
     }

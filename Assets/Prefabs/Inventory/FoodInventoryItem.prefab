@@ -269,9 +269,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::InventoryFood
   Item_Image: {fileID: 7663020231995392311}
   ItemName_TextField: {fileID: 6053699840305003578}
-  ItemAmount_Display: {fileID: 6236092028085971782}
-  ItemAmount_TextField: {fileID: 3187446601246580175}
-  SatisfactionValue: 0
+  ItemExtra_Display: {fileID: 6236092028085971782}
+  ItemExtra_TextField: {fileID: 3187446601246580175}
   button: {fileID: 3456770856405562251}
 --- !u!114 &7663020231995392311 stripped
 MonoBehaviour:

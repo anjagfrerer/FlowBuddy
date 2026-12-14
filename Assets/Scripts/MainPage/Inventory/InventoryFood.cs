@@ -4,16 +4,22 @@ using UnityEngine;
 
 public class InventoryFood : InventoryItemUI
 {
+    public override void HandleExtra()
+    {
+        SetAmount(itemData.Amount);
+    }
     public override void OnPress()
     {
-        DataManager.Instance.SubtractFromInventory(itemName);
-        amount -= 1;
+        DataManager.Instance.SubtractFromInventory(itemData.ItemName);
+        itemData.Amount -= 1;
+        SetAmount(itemData.Amount);
+        StatusBarManager.OnStatusValueAdd(itemData.SatisfactionValue);
+    }
 
-        
-        if(amount < 1)      DisableItem();
-        else if(amount < 2) ItemAmount_Display.SetActive(false);
-        else                ItemAmount_TextField.SetText(amount.ToString());
-
-        StatusBarManager.OnStatusValueAdd(SatisfactionValue);
+    void SetAmount(int value)
+    {
+        if(value < 1)      DisableItem();
+        else if(value < 2) ToggleExtraDisplay(false);
+        else               SetExtraDisplayValue(value.ToString());
     }
 }

@@ -2,67 +2,69 @@ using TMPro;
 using UnityEngine;
 using UnityEngine.UI;
 
+
+
 public abstract class InventoryItemUI : MonoBehaviour
 {
     [Header("UIElements")]
     [SerializeField]
     private Image Item_Image;
     [SerializeField]
-    protected TMP_Text ItemName_TextField;
-    [SerializeField] 
-    protected GameObject ItemAmount_Display;
-    [SerializeField] 
-    protected TMP_Text ItemAmount_TextField;
-    [SerializeField] 
-    protected int SatisfactionValue;
+    private TMP_Text ItemName_TextField;
+    [SerializeField]
+    private GameObject ItemExtra_Display;
+    [SerializeField]
+    private TMP_Text ItemExtra_TextField;
     [SerializeField]
     private Button button;
 
-    protected int amount;
-    protected string itemName;
+    protected class ItemData
+    {
+        public int Amount { get; set; }
+        public int SatisfactionValue { get; private set; }
+        public string ItemName { get; private set; }
+        public ShopItemCategory category { get; private set; }
+        public bool usedBefore { get; set; }
 
+        public ItemData(int amount, int satval, string itemName, ShopItemCategory cat, bool used)
+        {
+            Amount = amount;
+            SatisfactionValue = satval;
+            ItemName = itemName;
+            category = cat;
+            usedBefore = used;
+        }
+    }
+    protected ItemData itemData;
 
     void Awake()
     {
-        ItemAmount_TextField = ItemAmount_Display.GetComponentInChildren<TMP_Text>();
-        if(!ItemAmount_TextField) Debug.LogError($"{name}: No text component for item amount found.");
+        ItemExtra_TextField = ItemExtra_Display.GetComponentInChildren<TMP_Text>();
+        if (!ItemExtra_TextField) Debug.LogError($"{name}: No text component for item amount found.");
     }
-
-    public void InitializeUI(ItemEntry item,int count = 0)
+    public void InitializeUI(ItemEntry item, InventoryItem data)
     {
+        itemData = new ItemData(data.quantity, item.getSatisfactionValue(), data.itemName, item.getCategory(), data.used);
         Item_Image.sprite = item.getImage();
+        ItemName_TextField.text = item.getName();
 
-        itemName = item.getName();
-        ItemName_TextField.text = itemName;
-
-        amount = count;
-
-        if(amount > 1)
-            ItemAmount_TextField.text = amount.ToString();
-        else
-        {
-            ItemAmount_Display.SetActive(false);
-            if(amount< 1)
-            {
-                DisableItem();
-            }
-            else
-                EnableItem();
-        }
-
-        SatisfactionValue = item.getSatisfactionValue();
+        HandleExtra();
     }
     public void DisableItem()
     {
         button.interactable = false;
-        Item_Image.color = new Color(0,0,0,0.7f);
+        Item_Image.color = new Color(0, 0, 0, 0.7f);
+        ToggleExtraDisplay(false);
     }
-    public void EnableItem()
+
+    protected void ToggleExtraDisplay(bool enable) => ItemExtra_Display.SetActive(enable);
+    protected void SetExtraDisplayValue(string text)
     {
-        button.interactable = true;
-        Item_Image.color = new Color(255,255,255,1f);
+        ToggleExtraDisplay(true);
+        ItemExtra_TextField.SetText(text);
     }
-    
+
+    public abstract void HandleExtra();
     public abstract void OnPress();
 
 }

@@ -37,11 +37,83 @@ PrefabInstance:
       value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 3044634453624006174, guid: d023807f876def1c683b34ad2d797cde, type: 3}
+      propertyPath: m_Name
+      value: New
+      objectReference: {fileID: 0}
+    - target: {fileID: 3044634453624006174, guid: d023807f876def1c683b34ad2d797cde, type: 3}
       propertyPath: m_IsActive
       value: 1
       objectReference: {fileID: 0}
+    - target: {fileID: 4007275922009622490, guid: d023807f876def1c683b34ad2d797cde, type: 3}
+      propertyPath: m_SizeDelta.x
+      value: 50
+      objectReference: {fileID: 0}
+    - target: {fileID: 4007275922009622490, guid: d023807f876def1c683b34ad2d797cde, type: 3}
+      propertyPath: m_SizeDelta.y
+      value: 50
+      objectReference: {fileID: 0}
     - target: {fileID: 4122590611179989324, guid: d023807f876def1c683b34ad2d797cde, type: 3}
       propertyPath: m_SizeDelta.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4771168250332740925, guid: d023807f876def1c683b34ad2d797cde, type: 3}
+      propertyPath: m_Type
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4771168250332740925, guid: d023807f876def1c683b34ad2d797cde, type: 3}
+      propertyPath: m_Sprite
+      value: 
+      objectReference: {fileID: 21300000, guid: 24e2840f3def8b442b027c3dcecebb8c, type: 3}
+    - target: {fileID: 4771168250332740925, guid: d023807f876def1c683b34ad2d797cde, type: 3}
+      propertyPath: m_Color.b
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 4771168250332740925, guid: d023807f876def1c683b34ad2d797cde, type: 3}
+      propertyPath: m_Color.g
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 4771168250332740925, guid: d023807f876def1c683b34ad2d797cde, type: 3}
+      propertyPath: m_Color.r
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 5834324826039062679, guid: d023807f876def1c683b34ad2d797cde, type: 3}
+      propertyPath: m_text
+      value: new
+      objectReference: {fileID: 0}
+    - target: {fileID: 5834324826039062679, guid: d023807f876def1c683b34ad2d797cde, type: 3}
+      propertyPath: m_fontSize
+      value: 25.2
+      objectReference: {fileID: 0}
+    - target: {fileID: 5834324826039062679, guid: d023807f876def1c683b34ad2d797cde, type: 3}
+      propertyPath: m_fontAsset
+      value: 
+      objectReference: {fileID: 11400000, guid: 51d2b488baaf16e40ae792dee9d0b7a3, type: 2}
+    - target: {fileID: 5834324826039062679, guid: d023807f876def1c683b34ad2d797cde, type: 3}
+      propertyPath: m_fontColor.b
+      value: 0.14509805
+      objectReference: {fileID: 0}
+    - target: {fileID: 5834324826039062679, guid: d023807f876def1c683b34ad2d797cde, type: 3}
+      propertyPath: m_fontColor.g
+      value: 0.12941177
+      objectReference: {fileID: 0}
+    - target: {fileID: 5834324826039062679, guid: d023807f876def1c683b34ad2d797cde, type: 3}
+      propertyPath: m_fontColor.r
+      value: 0.105882354
+      objectReference: {fileID: 0}
+    - target: {fileID: 5834324826039062679, guid: d023807f876def1c683b34ad2d797cde, type: 3}
+      propertyPath: m_sharedMaterial
+      value: 
+      objectReference: {fileID: 5571215211070631888, guid: 51d2b488baaf16e40ae792dee9d0b7a3, type: 2}
+    - target: {fileID: 5834324826039062679, guid: d023807f876def1c683b34ad2d797cde, type: 3}
+      propertyPath: m_enableAutoSizing
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 5834324826039062679, guid: d023807f876def1c683b34ad2d797cde, type: 3}
+      propertyPath: m_fontColor32.rgba
+      value: 4280623387
+      objectReference: {fileID: 0}
+    - target: {fileID: 5834324826039062679, guid: d023807f876def1c683b34ad2d797cde, type: 3}
+      propertyPath: m_hasFontAssetChanged
       value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 5897361603023187668, guid: d023807f876def1c683b34ad2d797cde, type: 3}
@@ -184,6 +256,30 @@ PrefabInstance:
       propertyPath: m_AnchoredPosition.y
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 7982877284447259325, guid: d023807f876def1c683b34ad2d797cde, type: 3}
+      propertyPath: m_EffectColor.b
+      value: 0.14509805
+      objectReference: {fileID: 0}
+    - target: {fileID: 7982877284447259325, guid: d023807f876def1c683b34ad2d797cde, type: 3}
+      propertyPath: m_EffectColor.g
+      value: 0.12941177
+      objectReference: {fileID: 0}
+    - target: {fileID: 7982877284447259325, guid: d023807f876def1c683b34ad2d797cde, type: 3}
+      propertyPath: m_EffectColor.r
+      value: 0.105882354
+      objectReference: {fileID: 0}
+    - target: {fileID: 7982877284447259325, guid: d023807f876def1c683b34ad2d797cde, type: 3}
+      propertyPath: m_UseGraphicAlpha
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 7982877284447259325, guid: d023807f876def1c683b34ad2d797cde, type: 3}
+      propertyPath: m_EffectDistance.x
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 7982877284447259325, guid: d023807f876def1c683b34ad2d797cde, type: 3}
+      propertyPath: m_EffectDistance.y
+      value: 2
+      objectReference: {fileID: 0}
     - target: {fileID: 8744015393634547336, guid: d023807f876def1c683b34ad2d797cde, type: 3}
       propertyPath: m_AnchorMax.y
       value: 0
@@ -209,6 +305,17 @@ PrefabInstance:
       insertIndex: -1
       addedObject: {fileID: 6826523744309774720}
   m_SourcePrefab: {fileID: 100100000, guid: d023807f876def1c683b34ad2d797cde, type: 3}
+--- !u!114 &1266039545364769982 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 5834324826039062679, guid: d023807f876def1c683b34ad2d797cde, type: 3}
+  m_PrefabInstance: {fileID: 4712541774954724393}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f4688fdb7df04437aeb418b961361dc5, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Unity.TextMeshPro::TMPro.TextMeshProUGUI
 --- !u!114 &1320996487974191866 stripped
 MonoBehaviour:
   m_CorrespondingSourceObject: {fileID: 5995224074985471699, guid: d023807f876def1c683b34ad2d797cde, type: 3}
@@ -250,8 +357,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::InventoryAccessoire
   Item_Image: {fileID: 6338097141658153030}
   ItemName_TextField: {fileID: 7615299343254523211}
-  ItemAmount_Display: {fileID: 7721132532148853303}
-  SatisfactionValue: 50
+  ItemExtra_Display: {fileID: 7721132532148853303}
+  ItemExtra_TextField: {fileID: 1266039545364769982}
   button: {fileID: 1320996487974191866}
 --- !u!114 &7615299343254523211 stripped
 MonoBehaviour:

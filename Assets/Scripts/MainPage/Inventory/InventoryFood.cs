@@ -10,6 +10,8 @@ public class InventoryFood : InventoryItemUI
     }
     public override void OnPress()
     {
+        if(DragonRenderer.Busy()) return;
+        DragonRenderer.Eat?.Invoke();
         DataManager.Instance.SubtractFromInventory(itemData.ItemName);
         itemData.Amount -= 1;
         SetAmount(itemData.Amount);

@@ -15,3 +15,4 @@ MonoBehaviour:
   eyes: {fileID: -3376063698537044272, guid: 3be62c079f0660b49b0e2a4a5d496ac8, type: 3}
   snout: {fileID: 663427992432155009, guid: aa8d207a64c77464b83f800e26044c2c, type: 3}
   wings: {fileID: 989318750866808377, guid: a065c2890b3358e45bcb5734e3847081, type: 3}
+  arms: {fileID: 4278120580491971516, guid: 9b1db19c43032fc46943ecf349e3a6b4, type: 3}

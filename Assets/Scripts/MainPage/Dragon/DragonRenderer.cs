@@ -21,28 +21,36 @@ public class DragonRenderer : MonoBehaviour
     [SerializeField] Image dragonArms;
 
     public static Action<Mood> OnChangeMood;
-    public static Action OnPackageComplete;
+    public static Action Eat;
 
     private Mood currentMood = Mood.Happy;
-    private Coroutine currentAnimation;
+    private static Coroutine currentAnimation;
 
     void OnEnable()
     {
         OnChangeMood += SetMood;
+        Eat += Feed;
+        LearningPackageMainScreen.OnPackageComplete += Applaud;
     }
 
     void OnDisable()
     {
         OnChangeMood -= SetMood;
+        Eat -= Feed;
+        LearningPackageMainScreen.OnPackageComplete -= Applaud;
     }
+
+    public static bool Busy() => currentAnimation != null;
 
     public void Feed()
     {
+        if(currentAnimation != null) return;
         currentAnimation = StartCoroutine(PlayAnimation(feed));
     }
 
     public void Applaud()
     {
+        if(currentAnimation != null) return;
         currentAnimation = StartCoroutine(PlayAnimation(clap));
     }
 
@@ -59,7 +67,7 @@ public class DragonRenderer : MonoBehaviour
                 yield return null;
             } while (time < frame.duration);
         }
-
+        currentAnimation = null;
         SetMood(currentMood);
     }
     void SetMood(Mood mood)
@@ -75,6 +83,7 @@ public class DragonRenderer : MonoBehaviour
         dragonEyes.sprite = set.eyes;
         dragonSnout.sprite = set.snout;
         dragonWings.sprite = set.wings;
+        dragonArms.sprite = set.arms;
 
         currentMood = mood;
     }

@@ -8,6 +8,14 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 1352498214443512559, guid: d023807f876def1c683b34ad2d797cde, type: 3}
+      propertyPath: m_RaycastTarget
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 1626712076190649455, guid: d023807f876def1c683b34ad2d797cde, type: 3}
+      propertyPath: m_RaycastTarget
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 1742705433642391791, guid: d023807f876def1c683b34ad2d797cde, type: 3}
       propertyPath: m_Name
       value: ClothesInventoryItem
@@ -75,6 +83,10 @@ PrefabInstance:
     - target: {fileID: 4771168250332740925, guid: d023807f876def1c683b34ad2d797cde, type: 3}
       propertyPath: m_Color.r
       value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 4771168250332740925, guid: d023807f876def1c683b34ad2d797cde, type: 3}
+      propertyPath: m_RaycastTarget
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 5834324826039062679, guid: d023807f876def1c683b34ad2d797cde, type: 3}
       propertyPath: m_text

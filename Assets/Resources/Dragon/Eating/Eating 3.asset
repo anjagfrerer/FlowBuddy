@@ -12,7 +12,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: a2fa6272da272408ab30f7ea1e591ccc, type: 3}
   m_Name: Eating 3
   m_EditorClassIdentifier: Assembly-CSharp::DragonAnimationFrames
-  eyes: {fileID: 5708961479443090928, guid: 3be62c079f0660b49b0e2a4a5d496ac8, type: 3}
-  snout: {fileID: -2498699394974319261, guid: aa8d207a64c77464b83f800e26044c2c, type: 3}
-  wings: {fileID: 989318750866808377, guid: a065c2890b3358e45bcb5734e3847081, type: 3}
-  arms: {fileID: -1016436616859067170, guid: 9b1db19c43032fc46943ecf349e3a6b4, type: 3}
+  eyes: {fileID: 5708961479443090928, guid: 9607dd52bc753e591abd542fdf38ee72, type: 3}
+  snout: {fileID: 2116297899965731100, guid: 5cdb407c2b45ff214ada8d14b772c226, type: 3}
+  wings: {fileID: 989318750866808377, guid: 8331162637394f6dfb794ccafbd20471, type: 3}
+  arms: {fileID: 7906508987522258969, guid: 4f31bf574e47726cc9a965c2d169a448, type: 3}

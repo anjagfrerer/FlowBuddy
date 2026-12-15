@@ -1,34 +1,34 @@
 fileFormatVersion: 2
-guid: 9b1db19c43032fc46943ecf349e3a6b4
+guid: 4f31bf574e47726cc9a965c2d169a448
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: 4278120580491971516
-    second: Arms_0
+      213: -5241291705561067677
+    second: Arm_0
   - first:
-      213: 629924053708961409
-    second: Arms_1
+      213: -5836736191948761875
+    second: Arm_1
   - first:
-      213: -5739067391630183118
-    second: Arms_2
+      213: -1678204271498640645
+    second: Arm_2
   - first:
-      213: -157224434390004999
-    second: Arms_3
+      213: 4441203394582587296
+    second: Arm_3
   - first:
-      213: -1897174555545292015
-    second: Arms_4
+      213: 7327089056187910608
+    second: Arm_4
   - first:
-      213: -1016436616859067170
-    second: Arms_5
+      213: 7906508987522258969
+    second: Arm_5
   - first:
-      213: 435741937408118811
-    second: Arms_6
+      213: -8736302221216517647
+    second: Arm_6
   - first:
-      213: 2150242841821758343
-    second: Arms_7
+      213: 1334270757862541549
+    second: Arm_7
   - first:
-      213: 1024325025880175054
-    second: Arms_8
+      213: -5839244831152004513
+    second: Arm_8
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -137,13 +137,13 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: Arms_0
+      name: Arm_0
       rect:
         serializedVersion: 2
         x: 0
         y: 0
         width: 80
-        height: 112
+        height: 128
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -152,20 +152,20 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: cbb03826000fe5b30800000000000000
-      internalID: 4278120580491971516
+      spriteID: 36fc4dd96f03347b0800000000000000
+      internalID: -5241291705561067677
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Arms_1
+      name: Arm_1
       rect:
         serializedVersion: 2
         x: 80
         y: 0
         width: 80
-        height: 112
+        height: 128
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -174,20 +174,20 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 186fbc0e690fdb800800000000000000
-      internalID: 629924053708961409
+      spriteID: de45a379b5fbffea0800000000000000
+      internalID: -5836736191948761875
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Arms_2
+      name: Arm_2
       rect:
         serializedVersion: 2
         x: 160
         y: 0
         width: 80
-        height: 112
+        height: 128
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -196,74 +196,74 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 235fadb3d9cba50b0800000000000000
-      internalID: -5739067391630183118
+      spriteID: bf2c7c84b12d5b8e0800000000000000
+      internalID: -1678204271498640645
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Arms_3
+      name: Arm_3
       rect:
         serializedVersion: 2
         x: 240
         y: 0
         width: 80
-        height: 112
+        height: 128
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: 0
+      tessellationDetail: -1
       bones: []
-      spriteID: 82aa1538e265c3c54a0b4b4e5f6f2882
-      internalID: -157224434390004999
+      spriteID: 0a7aa55f4f252ad30800000000000000
+      internalID: 4441203394582587296
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Arms_4
+      name: Arm_4
       rect:
         serializedVersion: 2
         x: 320
         y: 0
         width: 80
-        height: 112
+        height: 128
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: 0
+      tessellationDetail: -1
       bones: []
-      spriteID: 7291c862ef6bfb89d9209c9df8273c6e
-      internalID: -1897174555545292015
+      spriteID: 0d98bbf0dac0fa560800000000000000
+      internalID: 7327089056187910608
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Arms_5
+      name: Arm_5
       rect:
         serializedVersion: 2
         x: 400
         y: 0
         width: 80
-        height: 112
+        height: 128
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: 0
+      tessellationDetail: -1
       bones: []
-      spriteID: 15a00c0a1f05da5c3bb75e45aac2f49a
-      internalID: -1016436616859067170
+      spriteID: 91892be980099bd60800000000000000
+      internalID: 7906508987522258969
       vertices: []
       indices: 
       edges: []
@@ -272,7 +272,7 @@ TextureImporter:
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 836a39ba8a65dc194ba9f960587a4762
+    spriteID: ee37be3d9c544d2508dfb9db352e8fc1
     internalID: 0
     vertices: []
     indices: 
@@ -282,14 +282,14 @@ TextureImporter:
     spriteCustomMetadata:
       entries:
       - key: SpriteEditor.SliceSettings
-        value: '{"sliceOnImport":false,"gridCellCount":{"x":6.0,"y":1.0},"gridSpriteSize":{"x":80.0,"y":112.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":2,"keepEmptyRects":false,"isAlternate":false}'
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":6.0,"y":1.0},"gridSpriteSize":{"x":80.0,"y":128.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":2,"keepEmptyRects":false,"isAlternate":false}'
     nameFileIdTable:
-      Arms_0: 4278120580491971516
-      Arms_1: 629924053708961409
-      Arms_2: -5739067391630183118
-      Arms_3: -157224434390004999
-      Arms_4: -1897174555545292015
-      Arms_5: -1016436616859067170
+      Arm_0: -5241291705561067677
+      Arm_1: -5836736191948761875
+      Arm_2: -1678204271498640645
+      Arm_3: 4441203394582587296
+      Arm_4: 7327089056187910608
+      Arm_5: 7906508987522258969
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

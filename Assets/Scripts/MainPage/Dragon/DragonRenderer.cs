@@ -1,6 +1,8 @@
 using System;
 using System.Collections;
+using System.Linq;
 using System.Threading.Tasks;
+using Unity.XR.OpenVR;
 using UnityEngine;
 using UnityEngine.UI;
 public class DragonRenderer : MonoBehaviour
@@ -19,8 +21,10 @@ public class DragonRenderer : MonoBehaviour
     [SerializeField] Image dragonSnout;
     [SerializeField] Image dragonWings;
     [SerializeField] Image dragonArms;
+    [SerializeField] Image dragonHat;
 
     public static Action<Mood> OnChangeMood;
+    public static Action<string> ChangeHat;
     public static Action Eat;
 
     private Mood currentMood = Mood.Happy;
@@ -30,16 +34,29 @@ public class DragonRenderer : MonoBehaviour
     {
         OnChangeMood += SetMood;
         Eat += Feed;
+        ChangeHat += SetHat;
         LearningPackageMainScreen.OnPackageComplete += Applaud;
     }
-
     void OnDisable()
     {
         OnChangeMood -= SetMood;
         Eat -= Feed;
+        ChangeHat -= SetHat;
         LearningPackageMainScreen.OnPackageComplete -= Applaud;
     }
 
+    void Start()
+    {
+        var currentHat = DataManager.Instance.appData.currentEquippedItem;
+        if (!string.IsNullOrEmpty(currentHat))
+        {
+            SetHat(currentHat);
+        }
+        else
+        {
+            dragonHat.gameObject.SetActive(false);
+        }
+    }
     public static bool Busy() => currentAnimation != null;
 
     public void Feed()
@@ -47,7 +64,6 @@ public class DragonRenderer : MonoBehaviour
         if(currentAnimation != null) return;
         currentAnimation = StartCoroutine(PlayAnimation(feed));
     }
-
     public void Applaud()
     {
         if(currentAnimation != null) return;
@@ -87,7 +103,6 @@ public class DragonRenderer : MonoBehaviour
 
         currentMood = mood;
     }
-
     void SetFrame(DragonAnimationFrames dragonAnimationFrames)
     {
         dragonEyes.sprite = dragonAnimationFrames.eyes;
@@ -96,5 +111,20 @@ public class DragonRenderer : MonoBehaviour
         dragonArms.sprite = dragonAnimationFrames.arms;
     }
 
+    void SetHat(string hatName = null)
+    {
+        if(!dragonHat.IsActive()) dragonHat.gameObject.SetActive(true);
+
+        var item = Resources.Load<ItemDatabase>("ItemDatabase").getItems().First(item => item.GetName() == hatName);
+        if (item != null)
+        {
+            dragonHat.sprite = item.GetClothesItemSprite();
+        }
+        else
+        {
+            Debug.LogError($"{name}: Hat '{hatName}' was not found.");
+        }
+        
+    }
 }
 

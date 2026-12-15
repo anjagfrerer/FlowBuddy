@@ -28,7 +28,7 @@ public class EditorDataManager : Editor
                 StatusBarManager.OnStatusValueAdd(-15);
             }
 
-            if (GUILayout.Button("Delete Appdata (Exit Playmode)", GUILayout.Height(30)))
+            if (GUILayout.Button("Delete Appdata (stops Play Mode)", GUILayout.Height(30)))
             {
                 ((DataManager)target).Editor_DeleteData();
                 EditorApplication.isPlaying = false;

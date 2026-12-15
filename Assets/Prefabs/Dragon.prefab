@@ -66,6 +66,7 @@ MonoBehaviour:
   dragonSnout: {fileID: 4691828533899030451}
   dragonWings: {fileID: 202901535355817836}
   dragonArms: {fileID: 4769950596255236451}
+  dragonHat: {fileID: 2427095183520565485}
 --- !u!114 &8858387901718920262
 MonoBehaviour:
   m_ObjectHideFlags: 0

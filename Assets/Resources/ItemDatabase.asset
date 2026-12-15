@@ -18,48 +18,58 @@ MonoBehaviour:
     price: 20
     category: 0
     satisfactionValue: 10
+    clothesItemSprite: {fileID: 0}
   - name: Banana
     image: {fileID: 21300000, guid: cb2a358cb282dd34d9b866d1e6b70838, type: 3}
     price: 30
     category: 0
     satisfactionValue: 15
+    clothesItemSprite: {fileID: 0}
   - name: Melon
     image: {fileID: 21300000, guid: afcb239a9a5823342960f98f235d76e8, type: 3}
     price: 35
     category: 0
     satisfactionValue: 18
+    clothesItemSprite: {fileID: 0}
   - name: Strawberry
     image: {fileID: 21300000, guid: 4348e1db336f23c498ae4007470d22e9, type: 3}
     price: 25
     category: 0
     satisfactionValue: 13
+    clothesItemSprite: {fileID: 0}
   - name: Grapes
     image: {fileID: 21300000, guid: 6ca8c74ed9d3e044dadb75bf23419b26, type: 3}
     price: 15
     category: 0
     satisfactionValue: 8
+    clothesItemSprite: {fileID: 0}
   - name: BeanieWithTassels
     image: {fileID: 21300000, guid: 365ff2c6a5538604bbdf475c76e47513, type: 3}
     price: 100
     category: 1
     satisfactionValue: 50
+    clothesItemSprite: {fileID: 1182784195508335311, guid: ef473f9ea6970845483cfc69dbc66301, type: 3}
   - name: BirthdayHat
     image: {fileID: 21300000, guid: 6ef9909c8d130c64389cc9c0eb91f220, type: 3}
     price: 80
     category: 1
     satisfactionValue: 40
+    clothesItemSprite: {fileID: -7278322918618094238, guid: ef473f9ea6970845483cfc69dbc66301, type: 3}
   - name: SunHat
     image: {fileID: 21300000, guid: 5710bba253f773f48a947cde911e3f31, type: 3}
     price: 120
     category: 1
     satisfactionValue: 60
+    clothesItemSprite: {fileID: -5926832121448541893, guid: ef473f9ea6970845483cfc69dbc66301, type: 3}
   - name: SantaHat
     image: {fileID: 21300000, guid: 6f955f561c703214d917cbf06a092999, type: 3}
     price: 140
     category: 1
     satisfactionValue: 70
+    clothesItemSprite: {fileID: -7566031879410477842, guid: ef473f9ea6970845483cfc69dbc66301, type: 3}
   - name: GraduationHat
     image: {fileID: 21300000, guid: 536652903ec463b4a924bcb28b6918ce, type: 3}
     price: 130
     category: 1
     satisfactionValue: 65
+    clothesItemSprite: {fileID: 3432692127742862960, guid: ef473f9ea6970845483cfc69dbc66301, type: 3}

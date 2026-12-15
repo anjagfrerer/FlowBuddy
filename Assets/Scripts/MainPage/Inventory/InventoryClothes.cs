@@ -16,7 +16,10 @@ public class InventoryClothes : InventoryItemUI
 
     public override void OnPress()
     {
+        if(!itemData.usedBefore) StatusBarManager.OnStatusValueAdd(itemData.SatisfactionValue);
         DataManager.Instance.setEquippedItem(itemData.ItemName);
         ToggleExtraDisplay(false);
+
+        DragonRenderer.ChangeHat.Invoke(itemData.ItemName);
     }
 }

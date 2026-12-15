@@ -25,10 +25,13 @@ public class ItemEntry
     private ShopItemCategory category;
     [SerializeField]
     private int satisfactionValue;
+    [SerializeField]
+    private Sprite clothesItemSprite;
 
-    public string getName() => name;
-    public Sprite getImage() => image;
-    public int getPrice() => price;
-    public ShopItemCategory getCategory() => category;
-    public int getSatisfactionValue() => satisfactionValue;
+    public string GetName() => name;
+    public Sprite GetImage() => image;
+    public int GetPrice() => price;
+    public ShopItemCategory GetCategory() => category;
+    public int GetSatisfactionValue() => satisfactionValue;
+    public Sprite GetClothesItemSprite() => clothesItemSprite;
 }

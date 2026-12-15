@@ -38,7 +38,7 @@ public class InventoryManager : MonoBehaviour
 
             foreach (var entry in inventory)
             {
-                ItemEntry item = ItemDatabase.getItems().First(item => item.getName() == entry.itemName);
+                ItemEntry item = ItemDatabase.getItems().First(item => item.GetName() == entry.itemName);
 
                 if (item == null)
                 {
@@ -66,12 +66,12 @@ public class InventoryManager : MonoBehaviour
     void AddItem(ItemEntry entry, InventoryItem data)
     {
         InventoryItemUI item;
-        switch (entry.getCategory())
+        switch (entry.GetCategory())
         {
             case ShopItemCategory.Food: item = Instantiate(FoodItemPrefab, ContentFood); break;
             case ShopItemCategory.Clothes: item = Instantiate(ClothesItemPrefab, ContentClothes); break;
             default:
-                Debug.LogError($"{name}: Undefined Shop Category '{entry.getCategory()}'");
+                Debug.LogError($"{name}: Undefined Shop Category '{entry.GetCategory()}'");
                 return;
         }
         InventoryUIItems.Add(item);

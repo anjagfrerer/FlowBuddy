@@ -16,8 +16,8 @@ public class ShopItemButton : MonoBehaviour
 
     public void Init(ItemEntry itemEntry)
     {
-        nameText.text = itemEntry.getName();
-        priceText.text = itemEntry.getPrice() + " coins";
-        img.sprite = itemEntry.getImage();
+        nameText.text = itemEntry.GetName();
+        priceText.text = itemEntry.GetPrice() + " coins";
+        img.sprite = itemEntry.GetImage();
     }
 }

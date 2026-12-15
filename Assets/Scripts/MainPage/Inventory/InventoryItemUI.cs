@@ -44,9 +44,9 @@ public abstract class InventoryItemUI : MonoBehaviour
     }
     public void InitializeUI(ItemEntry item, InventoryItem data)
     {
-        itemData = new ItemData(data.quantity, item.getSatisfactionValue(), data.itemName, item.getCategory(), data.used);
-        Item_Image.sprite = item.getImage();
-        ItemName_TextField.text = item.getName();
+        itemData = new ItemData(data.quantity, item.GetSatisfactionValue(), data.itemName, item.GetCategory(), data.used);
+        Item_Image.sprite = item.GetImage();
+        ItemName_TextField.text = item.GetName();
 
         HandleExtra();
     }

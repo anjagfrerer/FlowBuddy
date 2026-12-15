@@ -28,13 +28,13 @@ public class CheckoutPanel : MonoBehaviour
     {
         selectedItem = item;
         isSelected = true;
-        Debug.Log("Selected item: " + selectedItem.getName() + ", Category: " + selectedItem.getCategory());
-        itemInfoText.text = selectedItem.getName() + ": " + selectedItem.getPrice() + " coins";
+        Debug.Log("Selected item: " + selectedItem.GetName() + ", Category: " + selectedItem.GetCategory());
+        itemInfoText.text = selectedItem.GetName() + ": " + selectedItem.GetPrice() + " coins";
     }
 
     public void OnBuyClicked()
     {
-        Debug.Log("Coins: " + DataManager.Instance.appData.user.coins + " Price: " + selectedItem.getPrice());
+        Debug.Log("Coins: " + DataManager.Instance.appData.user.coins + " Price: " + selectedItem.GetPrice());
 
         if (!isSelected)
         {
@@ -43,17 +43,17 @@ public class CheckoutPanel : MonoBehaviour
             return;
         }
 
-        if (DataManager.Instance.appData.user.coins >= selectedItem.getPrice())
+        if (DataManager.Instance.appData.user.coins >= selectedItem.GetPrice())
         {
-            DataManager.Instance.appData.user.coins -= selectedItem.getPrice();
+            DataManager.Instance.appData.user.coins -= selectedItem.GetPrice();
             
             // Add item
-            bool purchased = DataManager.Instance.AddToInventory(selectedItem.getName(), selectedItem.getCategory(), 1);
+            bool purchased = DataManager.Instance.AddToInventory(selectedItem.GetName(), selectedItem.GetCategory(), 1);
 
             DataManager.Instance.SaveData();
 
             if (purchased)
-                Debug.Log(selectedItem.getName() + " purchased!");
+                Debug.Log(selectedItem.GetName() + " purchased!");
         }
         else
         {

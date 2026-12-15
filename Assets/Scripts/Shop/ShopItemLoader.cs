@@ -45,7 +45,7 @@ public class ShopItemLoader : MonoBehaviour
 
         foreach (var item in itemEntry)
         {
-            if ((int) item.getCategory() == category)
+            if ((int) item.GetCategory() == category)
                 AddListItem(item);
         }
     }

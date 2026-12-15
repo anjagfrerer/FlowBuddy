@@ -61,11 +61,12 @@ public class CheckoutPanel : MonoBehaviour
         }
     }
 
-    public void CheatCoins()
+    // Use in the Inspector
+    public void EditorAddCoins()
     {
         DataManager.Instance.appData.user.coins += 1000;
         DataManager.Instance.SaveData();
-        Debug.Log("1000 coins added!");
+        Debug.Log("100 coins added!");
         // Update coins display
         coinsDisplay.DisplayCoins();
     }

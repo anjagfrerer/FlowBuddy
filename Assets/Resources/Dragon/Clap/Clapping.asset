@@ -33,5 +33,3 @@ MonoBehaviour:
     duration: 0.2
   - dragonAnimationFrames: {fileID: 11400000, guid: 0e6ef82e1504ec815898b5cfea8168cf, type: 2}
     duration: 0.2
-  - dragonAnimationFrames: {fileID: 11400000, guid: bfaf8003db7a8969a9d4aefe9c974d22, type: 2}
-    duration: 0

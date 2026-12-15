@@ -1,6 +1,5 @@
 ﻿using UnityEngine;
 using System.Collections.Generic;
-using UnityEditor.UI;
 
 /// <summary>
 /// The Panel Controller is the main controller for opening and closing Panels

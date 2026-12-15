@@ -8,6 +8,7 @@ using System.Linq;
 public class LearningPackageMainScreen : MonoBehaviour
 {
     public static event Action OnTaskMissed;
+    public static event Action OnPackageComplete;
 
     [Header("Hierarchy Assignments")]
     public Transform taskContentArea; 
@@ -157,6 +158,7 @@ public class LearningPackageMainScreen : MonoBehaviour
 
         FeedbackManager.Play(FeedbackType.Success);
 
+        OnPackageComplete.Invoke();
         if (toastWindow != null)
         {
             toastWindow.ShowToast($"Congratulations! You completed the learning package! +{packageCoins} coins", 3.0f);

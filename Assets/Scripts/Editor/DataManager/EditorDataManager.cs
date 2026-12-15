@@ -28,10 +28,10 @@ public class EditorDataManager : Editor
                 StatusBarManager.OnStatusValueAdd(-15);
             }
 
-            if (GUILayout.Button("Reset Username", GUILayout.Height(30)))
+            if (GUILayout.Button("Delete Appdata (Exit Playmode)", GUILayout.Height(30)))
             {
-                ((DataManager)target).appData.user.username = null;
-                ((DataManager)target).SaveData();
+                ((DataManager)target).Editor_DeleteData();
+                EditorApplication.isPlaying = false;
             }
         }
         if (!Application.isPlaying)

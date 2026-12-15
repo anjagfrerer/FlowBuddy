@@ -40,6 +40,14 @@ public class DataManager : MonoBehaviour
         File.WriteAllText(filePath, json);
     }
 
+    public void Editor_DeleteData()
+    {
+        if(File.Exists(filePath) && (JsonUtility.FromJson<AppData>(File.ReadAllText(filePath))!= null))
+            File.Delete(filePath);
+        else
+            Debug.LogError($"{name}: File not exist or not appdata");
+    }
+
     public void LoadData()
     {
         if (File.Exists(filePath))

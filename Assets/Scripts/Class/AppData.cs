@@ -10,4 +10,5 @@ public class AppData
     public string currentEquippedItem = "";
     public int StatusValue = 50;
     public int energyModelVersion; // für die einmalige Umstellung auf Löffel
+    public bool helpHintSeen; // Hilfe-Popup auf der Hauptseite wurde schon gezeigt
 }

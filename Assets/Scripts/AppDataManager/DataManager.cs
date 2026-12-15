@@ -24,9 +24,14 @@ public class DataManager : MonoBehaviour
         Instance = this;
         DontDestroyOnLoad(gameObject);
 
+        InitDataManager();
+        LoadData();
+    }
+
+    public void InitDataManager()
+    {
         filePath = Path.Combine(Application.persistentDataPath, "flowbuddy_data.json");
         Debug.Log($"Appdata will be stored in: {filePath}");
-        LoadData();
     }
 
     public void SaveData()
